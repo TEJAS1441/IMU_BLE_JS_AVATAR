@@ -5,8 +5,8 @@ Short description
 
 Components
 - python/ble_client.py — BLE client that connects to NU7 devices, parses notifications, and forwards text payloads to the WebSocket hub.
-- python/app.js — Node.js WebSocket + static HTTP server (serves the web UI, accepts BLE publisher messages on `/ble` and broadcasts to browser clients on `/ws`).
-- 1_js_experiment/* — front-end (script.js, index.html, avatar assets, three.js usage).
+- ./app.js — Node.js WebSocket + static HTTP server (serves the web UI, accepts BLE publisher messages on `/ble` and broadcasts to browser clients on `/ws`).
+- IMU_BLE_JS_AVATAR/* — front-end (script.js, index.html, avatar assets, three.js usage).
 
 Ports
 - HTTP (static files): 8000
@@ -31,7 +31,7 @@ Quick setup
 
 1. Open a terminal and go to the project folder:
 ```bash
-cd /home/tejas/Documents/nu7/avatar_ble/1_js_experiment
+cd IMU_BLE_JS_AVATAR
 ```
 
 2. Install Node deps (from project root):
@@ -70,7 +70,7 @@ Run the services
 1. Start the Node server (static files + WS hub):
 ```bash
 # from project root
-node python/app.js
+node app.js
 # or, if app.js is at project root:
 # node app.js
 ```
